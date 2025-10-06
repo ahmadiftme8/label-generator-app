@@ -1,0 +1,6 @@
+streamlit
+pandas
+pillow
+openpyxl
+arabic-reshaper
+python-bidi
