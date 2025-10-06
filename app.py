@@ -16,7 +16,7 @@ if 'data_processed' not in st.session_state:
     st.session_state.data_processed = "0 KB"
 
 # Page config
-st.set_page_config(page_title="Label Studio Pro", layout="wide", initial_sidebar_state="collapsed")
+st.set_page_config(page_title="Label Generator", layout="wide", initial_sidebar_state="collapsed")
 
 # Enhanced Notion/Google-inspired CSS with overrides
 st.markdown("""
@@ -374,7 +374,7 @@ st.markdown("""
 # Header
 st.markdown("""
 <div class="header-section">
-    <h1 class="header-title">Label Studio Pro</h1>
+    <h1 class="header-title">Label Generator</h1>
     <p class="header-subtitle">Transform The Excel files into professional shelf labels </p>
 </div>
 """, unsafe_allow_html=True)
@@ -503,4 +503,4 @@ with st.sidebar:
     """)
 
 # Footer
-st.markdown('<div class="footer">Built with ❤️ by Fateme · Label Studio Pro © 2025</div>', unsafe_allow_html=True)
+st.markdown('<div class="footer">Built with ❤️ by Fateme ·  © 2024</div>', unsafe_allow_html=True)
